@@ -1,0 +1,28 @@
+Install the following dependencies before running:
+    *Please note that opencv is only used for processing input images and not for creating the CNN*
+    - pip install opencv-python
+    - pip install numpy
+
+Files to run:
+    - test_mnist.py: a file used to load and run the network. It created a confusion matrix output for convenience of analysis
+    - test_asl.py: a file used to load and run the network. It created a confusion matrix output for convenience of analysis
+    - test_imdb.py: a file used to load and run the network. It created a confusion matrix output for convenience of analysis
+
+Directory structure:
+root
+    - contains classes for the CNN's functions including softmax, convolution, and cnn
+
+mnist
+    - train_mnist.py: a file used to train the network and save it to a file
+    - trained_mnist.pkl: the trained network's weights and biases in a binary format
+    - test_mnist.py: a file used to load and run the network. It created a confusion matrix output for convenience of analysis
+
+asl
+    - train_asl.py: a file used to train the network and save it to a file
+    - trained_asl.pkl: the trained network's weights and biases in a binary format. Please note to save time, this model is trained with a low complexity network.
+    - test_asl.py: a file used to load and run the network. It created a confusion matrix output for convenience of analysis
+
+imdb
+    - train_imdb.py: a file used to train the network and save it to a file
+    - trained_imdb.pkl: the trained network's weights and biases in a binary format
+    - test_imdb.py: a file used to load and run the network. It created a confusion matrix output for convenience of analysis
